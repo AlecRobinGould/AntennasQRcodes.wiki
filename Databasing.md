@@ -30,3 +30,5 @@ Back on xampp control panel, click on the config button for Apache and edit the 
 * Set the database user.
 * Set the database password. And make sure this is a good password!
 * set "AllowNoPassword" to false.
+
+Now stop Apache and MySQL, and rerun it. Login into phpmyadmin to see if everything works.
