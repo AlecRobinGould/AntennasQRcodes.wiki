@@ -6,4 +6,8 @@ The PC you are configuring this repo on will require the following:
 * PHP (remember to set environment variables)
 * Xampp
 
+Test by running these commands
+![image](https://github.com/AlecRobinGould/AntennasQRcodes/assets/95220293/a652d360-628c-4a9e-bcec-9b64b874f4cd)
+
+
 install these, then proceed to the next step.
