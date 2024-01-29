@@ -5,6 +5,7 @@ Launch xampp control panel and configure the Apache server and MySQL:
 
 * Set the database host.
 * Set the database port (This will be configured soon... Make sure it's and available port).
+* Do not set anything under "Authentication type" yet. this will come later.
 
 ![image](https://github.com/AlecRobinGould/AntennasQRcodes/assets/95220293/16eaaa42-5428-4670-b4ca-a85f818f5221)
 
