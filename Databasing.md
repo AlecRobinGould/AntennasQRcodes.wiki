@@ -25,7 +25,7 @@ On phpmyadmin:
 
 ![image](https://github.com/AlecRobinGould/AntennasQRcodes/assets/95220293/e4bb7991-a418-4acf-9fb4-31bffbdcb980)
 
-Back on xampp control panel, click on the config button for Apache and edit the phpMyAdmin config file.
+Back on xampp control panel, click on the config button for Apache and edit the phpMyAdmin config file. (See first figure - underlined in red)
 * Set the database user.
 * Set the database password. And make sure this is a good password!
 * set "AllowNoPassword" to false.
