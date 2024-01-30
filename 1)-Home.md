@@ -1,5 +1,16 @@
-## Welcome to the AntennasQRcodes wiki!
+### PC pre-requisites
 
-This wiki will demonstrate how to set up the Antennas QR code website on any PC. Navigate to the relevant section using the ToC on the right tab.
+The PC you are configuring this repo on will require the following:
 
-![image](https://github.com/AlecRobinGould/AntennasQRcodes/assets/95220293/0d21113d-6da1-42b5-a5d2-a89590468e24)
+* git (not required, but makes life easier)
+* PHP (remember to set environment variables)
+* Xampp
+
+install these, then proceed to the next step.
+
+Test by running these commands:
+
+* ```git --version```
+* ```php -v```
+
+![image](https://github.com/AlecRobinGould/AntennasQRcodes/assets/95220293/a652d360-628c-4a9e-bcec-9b64b874f4cd)
