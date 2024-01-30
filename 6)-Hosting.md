@@ -1,3 +1,5 @@
+This is not a detailed guide, since it's not specifically relevant to this project. Consult your network admin, or Uncle Google...
+
 ## Internal use
 
 If you plan on using this QR code generator for internal use, your setup is done!
