@@ -1,34 +1,21 @@
-### Xampp setup
-This page describes the webserver and database setup. This is quite universal, so make decisions as you go along on the configurable paramenters.
-## Apache setup
-Launch xampp control panel and configure the Apache server and MySQL:
+# Website config
+Once the webserver is setup, now we need to create the database tables (There is a template for this), and move the website code into the applicable repo.
 
-* Set the database host.
-* Set the database port (This will be configured soon... Make sure it's and available port).
-* Do not set anything under "Authentication type and info" yet. this will come later.
+Clone the QR code repo into htdocs folder of the xampp file structure.
+example: 
 
-![image](https://github.com/AlecRobinGould/AntennasQRcodes/assets/95220293/16eaaa42-5428-4670-b4ca-a85f818f5221)
+* ```cd C:\xampp\htdocs```
+* ```git clone https://github.com/AlecRobinGould/AntennasQRcodes```
 
-* Press config, on the xampp control panel.
-* Tick checkboxes under Autostart of modules: "Apache" and "MySQL".
-* Press "Service and Port Settings".
-* Set Apache and My SQL ports.
+On the Xampp control panel, set the default folder for the website. Edit the httpd.conf. cntl+f and search for "DocumentRoot". Replace it with DocumentRoot "C:/xampp/htdocs/AntennasQRcodes/src", or whichever is relevant to you.
 
-![image](https://github.com/AlecRobinGould/AntennasQRcodes/assets/95220293/4ccfc54c-cf7a-41f3-8800-730d82d4a039)
+In "C:\xampp\htdocs\QRCode\src\config" edit the "environment.php" file with the database info you set in the previous section.
 
-## Database setup
+stop the Apache and MySQL services if they are running. On the command prompt:
 
-Run the Apache and MySQL services. Login to phpmyadmin by clicking on the Admin button adjacent to the MySQL actions. This will auto login to the settings defined for your database.
+* ```cd C:\xampp\htdocs\QRCode\src\install``` (or similar)
+* ```php setup.php```
 
-On phpmyadmin:
-* add a database called qrcode
-* edit the password for the "root" user with localhost hostname. (hold onto this password for the next step)
+Restart the Apache and MySQL service. Test your website! 
 
-![image](https://github.com/AlecRobinGould/AntennasQRcodes/assets/95220293/e4bb7991-a418-4acf-9fb4-31bffbdcb980)
-
-Back on xampp control panel, click on the config button for Apache and edit the phpMyAdmin config file. (See first figure - underlined in red)
-* Set the database user.
-* Set the database password. And make sure this is a good password!
-* set "AllowNoPassword" to false.
-
-Now stop Apache and MySQL, and rerun it. Login into phpmyadmin to see if everything works.
+Highest authority user: superadmin password: superadmin (or whatever password you want to set it. Set this is phpmyadmin)
