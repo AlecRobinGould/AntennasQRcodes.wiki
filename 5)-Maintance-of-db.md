@@ -1,9 +1,13 @@
-# Database maintenace & version control
+This is not a detailed guide, since it's not specifically relevant to this project. Consult your network admin, or Uncle Google...
 
-I will not detail this step, but make sure that all configurable files, and database files (including actual QR codes) are backed-up regularly.
+## Internal use
 
-Here is an example of folder one would want to back-up:
+If you plan on using this QR code generator for internal use, your setup is done!
 
-![image](https://github.com/AlecRobinGould/AntennasQRcodes/assets/95220293/df8ed5e2-eec3-4dc2-b176-a676767999f2)
+## External use
+**Firstly, make sure all your passwords in this project are very secure!!!**
 
-Make use of SVN, or back-up to a private git repo. When (not if...) data gets lost or destroyed, simply clone the back-up and continue like nothing happened!
+If you plan on using this QR code generator for external use, your next step is to:
+
+* divert this though an external IP by opening ports on your router - (you will connect to the host using that specific port in the URL)
+* host this on your own custom domain (Preferred)
